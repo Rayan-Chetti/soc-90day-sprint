@@ -1,0 +1,15 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: SOC 90-Day Sprint
+  structure:
+    - type: section
+      key: htb-cdsa
+      title: HTB CDSA
+      path: htb-cdsa
+      children:
+        - type: space
+          key: incident-handling
+          title: Incident Handling
+          path: incident-handling
+          content:
+            directory: ./htb-cdsa
