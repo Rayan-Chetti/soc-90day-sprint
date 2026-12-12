@@ -17,7 +17,7 @@
 ### The Cyber Kill Chain (Lockheed Martin)
 A linear, 7-stage attack lifecycle explaining how adversaries operate from initial reconnaissance through to completing their goals. Breaking the chain at early stages prevents lateral propagation and minimizes operational damage.
 
-![Cyber Kill Chain](428718c2.jpg)
+![Cyber Kill Chain](assests/428718c2.jpg)
 
 1. **Reconnaissance:** Gathering target intelligence (OSINT, port scanning, identifying vulnerable assets).
 2. **Weaponization:** Coupling exploits with malicious payloads (weaponized documents, script packages, or custom binaries).
