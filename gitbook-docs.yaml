@@ -6,10 +6,12 @@ site:
       key: htb-cdsa
       title: HTB CDSA
       path: htb-cdsa
+      default: true
       children:
         - type: space
           key: incident-handling
           title: Incident Handling
           path: incident-handling
+          default: true
           content:
             directory: ./htb-cdsa
