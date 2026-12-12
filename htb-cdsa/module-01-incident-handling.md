@@ -17,7 +17,7 @@
 ### The Cyber Kill Chain (Lockheed Martin)
 A linear, 7-stage attack lifecycle explaining how adversaries operate from initial reconnaissance through to completing their goals. Breaking the chain at early stages prevents lateral propagation and minimizes operational damage.
 
-![Cyber Kill Chain](assests/428718c2.jpg)
+![Cyber Kill Chain](assets/cyber-kill-chain.jpg)
 
 1. **Reconnaissance:** Gathering target intelligence (OSINT, port scanning, identifying vulnerable assets).
 2. **Weaponization:** Coupling exploits with malicious payloads (weaponized documents, script packages, or custom binaries).
@@ -34,7 +34,7 @@ A linear, 7-stage attack lifecycle explaining how adversaries operate from initi
 ### MITRE ATT&CK® Framework
 A structured matrix mapping adversary behavior, where **Tactics** are the columns (the attacker's goals) and **Techniques & Sub-Techniques** are the cells (the specific methods used).
 
-![MITRE ATT&CK Matrix](content_b81bbc_revised.jpg)
+![MITRE ATT&CK Matrix](assets/mitre-attack-matrix.jpg)
 
 * **Tactics (Columns):** The adversary's immediate operational goal (e.g., Initial Access `TA0001`, Execution `TA0002`, Persistence `TA0003`, Defense Evasion `TA0005`, Exfiltration `TA0010`).
 * **Techniques (Cells):** How an attacker achieves a tactic (e.g., Phishing `T1566` under Initial Access).
@@ -46,7 +46,7 @@ A structured matrix mapping adversary behavior, where **Tactics** are the column
 ### The Pyramid of Pain (David Bianco)
 A model ranking Indicators of Compromise (IOCs) based on how much operational pain and cost changing that indicator inflicts on an attacker.
 
-![Pyramid of Pain](id-59d0-2-image.jpg)
+![Pyramid of Pain](assets/pyramid-of-pain.jpg)
 
 * **Hash Values (Trivial - Green):** MD5/SHA256 hashes. Changing a single bit creates a new hash instantly at zero cost to the attacker.
 * **IP Addresses (Easy - Teal):** C2 IPs, proxy servers. Attackers trivially hop to new compromised IPs or VPN endpoints.
